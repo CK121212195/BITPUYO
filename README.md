@@ -1,15 +1,10 @@
-# 🧩 BITPUYO
+# BITPUYO（びっぷよ） → MEMPOOL POP
 
-フィアットのブロックを消し去り、Satsを積み上げるためのWebパズルゲームです。
+**このゲームは「ビットコインのおもちゃばこ」に引っ越して、3D になりました。**
+👉 https://satoshi-catcher.pages.dev/mempool-pop/
 
-## 📝 概要
-ブラウザで手軽に遊べるビットコインテーマの落ち物パズルゲームです。落ちてくるブロックを戦略的に並べて連鎖を狙い、画面をクリーンに保ちます。インフレの波に飲み込まれず、最高スコアを目指してください。
+**This game has moved to the Bitcoin Toybox and is now 3D:** https://satoshi-catcher.pages.dev/mempool-pop/
 
-## 🚀 特徴
-- 🪙 ビットコインの世界観をベースにしたUI/UX
-- 🛡️ 完全にクリーンなオープンソースコード（広告・トラッカーなし）
-- ⚡ PC・スマホのブラウザで即座にプレイ可能
-
-## ⚡ Value for Value
-このプロジェクトが気に入ったら、開発維持のためにSatsのスタッキング（寄付）をお願いします。
-- Lightning Address: brashridge65@walletofsatoshi.com
+- このリポジトリの `index.html` は、新しい場所へ案内するだけのページです（GitHub Pages で開くと、自動で移動します）。前のゲームのコードは、git の履歴に残っています。
+- 新しいゲームのソース：https://github.com/CK121212195/Satoshi-Catcher （`mempool-pop/`）
+- 投げ銭の受け取り先（Lightning Address）：`kotokoto@walletofsatoshi.com`
